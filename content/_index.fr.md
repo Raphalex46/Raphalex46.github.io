@@ -23,11 +23,16 @@ J'aime les ordinateurs, la musique (particulièrement le métal), le karaoké et
 
 Je suis guitariste dans un petit groupe de thrash metal français qui s'appelle
 **Kernel Panik** (je suis très fier de ce mot). Vous pouvez trouver notre
-musique [ici](https://soundcloud.com/kernel-panik) et nous suivre sur Instagram
+musique sur [Soundcloud](https://soundcloud.com/kernel-panik) ou
+[Bandcamp](https://kernelpanikthrash.bandcamp.com), et nous suivre sur
+Instagram
 [ici](https://www.instagram.com/kernel_panik_thrash/).
 
 C'est du crossover / thrash, alors ayez une bière près de vous et soyez
 prêts à sauter dans le pogo !
+
+Vous pouvez aussi écouter le dernier morceau de Kernel Panik juste ici !
+<iframe style="border: 0; width: 100%; height: 120px;" src="https://bandcamp.com/EmbeddedPlayer/track=2209017231/size=large/bgcol=333333/linkcol=2ebd35/tracklist=false/artwork=small/transparent=true/" seamless><a href="https://kernelpanikthrash.bandcamp.com/track/moshpit-massacre">Moshpit Massacre by Kernel Panik</a></iframe>
 
 ### Blog
 

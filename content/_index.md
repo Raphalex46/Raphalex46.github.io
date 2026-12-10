@@ -21,12 +21,17 @@ I like computers, music (especially of the metal variety), singing karaoke and m
 
 ### Music
 
-I'm the guitar player in a small french thrash metal band called **Kernel Panik**
-(I am very happy with that name). You can find our music [here](https://soundcloud.com/kernel-panik) and
-follow us on Instagram [here](https://www.instagram.com/kernel_panik_thrash/).
+I'm the guitar player in a small french thrash metal band called **Kernel
+Panik** (I am very happy with that name). You can find our music on
+[Soundcloud](https://soundcloud.com/kernel-panik) or
+[Bandcamp](https://kernelpanikthrash.bandcamp.com), and follow us on Instagram
+[here](https://www.instagram.com/kernel_panik_thrash/).
 
 The music is crossover / thrash, so keep a beer near you and be ready to jump
 in the pit!
+
+Listen to the latest Kernel Panik track right here on this page!
+<iframe style="border: 0; width: 100%; height: 120px;" src="https://bandcamp.com/EmbeddedPlayer/track=2209017231/size=large/bgcol=333333/linkcol=2ebd35/tracklist=false/artwork=small/transparent=true/" seamless><a href="https://kernelpanikthrash.bandcamp.com/track/moshpit-massacre">Moshpit Massacre by Kernel Panik</a></iframe>
 
 ### Blog
 
