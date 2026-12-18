@@ -64,3 +64,19 @@ really sure about having my e-mail address in public).
 - [Soundcloud](https://soundcloud.com/kernel-panik)
 - [GitHub](https://github.com/Raphalex46)
 - [Instagram](https://www.instagram.com/kernel_panik_thrash/)
+
+### Blogroll
+
+Since I'm trying to find other ways than social media to connect with other people in these troubled times,
+I'm trying here to make a list of blog recommendations with a [blogroll](https://alexsci.com/blog/blogroll-network/).
+
+I'll try setting up an RSS feed later as well with a blogroll.
+
+In the meantime, check out these other sites:
+
+- [PrairieBot's website](https://prairiebot.neocities.org/)
+- [Prairie-Lab](https://prairie-lab.fr) -  A fun little playground in collaboration with PrairieBot
+- [The Wool Pile](https://www.sheeeeeeeep.art/index.html)
+- [The Luddite](https://theluddite.org/) 
+- [Erwan Auer](https://www.erwan-auer.com/)
+- [Michael Paper](https://michaelpaper.xyz/)
