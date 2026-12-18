@@ -88,8 +88,6 @@ This is completely GDPR compliant, no personal data is collected, this is simply
 
 Every page therefore has the following logo in the footer:
 
-<a href="https://librecounter.org/referer/show">
-<img class="librecounter_main" src="https://librecounter.org/counter.svg" referrerpolicy="unsafe-url" alt="Logo for librecounter"></img>
-</a>
+<img class="librecounter_main" src="https://librecounter.org/counter.svg" alt="Logo for librecounter"></img>
 
-Clicking on the LibreCounter logo on any page will take you to the stats.
+Clicking on that logo on any page will take you to the stats.
