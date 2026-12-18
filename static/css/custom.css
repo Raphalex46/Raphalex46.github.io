@@ -21,3 +21,14 @@
   left: 50%;
   text-align: center;
 }
+
+.librecounter_main {
+  margin: auto;
+}
+
+.librecounter {
+  height: 2.5em;
+  width: auto;
+  display: inline;
+  vertical-align: middle;
+}

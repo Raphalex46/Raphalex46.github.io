@@ -80,3 +80,16 @@ In the meantime, check out these other sites:
 - [The Luddite](https://theluddite.org/) 
 - [Erwan Auer](https://www.erwan-auer.com/)
 - [Michael Paper](https://michaelpaper.xyz/)
+
+# Stats
+
+I'm trying to keep track of traffice to this website using [LibreCounter](https://github.com/alexfernandez/librecounter).
+This is completely GDPR compliant, no personal data is collected, this is simply for checking traffic.
+
+Every page therefore has the following logo in the footer:
+
+<a href="https://librecounter.org/referer/show">
+<img class="librecounter_main" src="https://librecounter.org/counter.svg" referrerpolicy="unsafe-url" alt="Logo for librecounter"></img>
+</a>
+
+Clicking on the LibreCounter logo on any page will take you to the stats.
