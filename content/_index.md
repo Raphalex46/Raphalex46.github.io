@@ -81,9 +81,9 @@ In the meantime, check out these other sites:
 - [Erwan Auer](https://www.erwan-auer.com/)
 - [Michael Paper](https://michaelpaper.xyz/)
 
-# Stats
+### Stats
 
-I'm trying to keep track of traffice to this website using [LibreCounter](https://github.com/alexfernandez/librecounter).
+I'm trying to keep track of traffic to this website using [LibreCounter](https://github.com/alexfernandez/librecounter).
 This is completely GDPR compliant, no personal data is collected, this is simply for checking traffic.
 
 Every page therefore has the following logo in the footer:
