@@ -91,3 +91,7 @@ Every page therefore has the following logo in the footer:
 <img class="librecounter_main" src="https://librecounter.org/counter.svg" alt="Logo for librecounter"></img>
 
 Clicking on that logo on any page will take you to the stats.
+
+### Feed
+
+Add my [RSS feed](/atom.xml) to your favorite reader to get my new blog posts!
