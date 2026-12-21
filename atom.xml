@@ -1,0 +1,488 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+    <title>Raphaël Colin</title>
+    <link rel="self" type="application/atom+xml" href="https://raphalex46.github.io/atom.xml"/>
+    <link rel="alternate" type="text/html" href="https://raphalex46.github.io"/>
+    <generator uri="https://www.getzola.org/">Zola</generator>
+    <updated>2025-08-10T00:00:00+00:00</updated>
+    <id>https://raphalex46.github.io/atom.xml</id>
+    <entry xml:lang="en">
+        <title>La Cartoonerie - A look at creation games and their unique language</title>
+        <published>2025-08-10T00:00:00+00:00</published>
+        <updated>2025-08-10T00:00:00+00:00</updated>
+        
+        <author>
+          <name>Raphaël Colin</name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://raphalex46.github.io/blog/cartoonerie/"/>
+        <id>https://raphalex46.github.io/blog/cartoonerie/</id>
+        
+        <content type="html" xml:base="https://raphalex46.github.io/blog/cartoonerie/">&lt;p&gt;In 2019, I was in the final year of my computer science bachelor and needed to
+find an internship in order to get the degree. At this point, I wasn&#39;t
+desperate enough to give up on finding an internship in something that
+interested me.&lt;/p&gt;
+&lt;p&gt;At the time, I was interested in games and educational stuff, mostly related to
+creation tools. This lead me to think about &lt;em&gt;La Cartoonerie&lt;/em&gt;, a website for
+creating and sharing cartoons which really left a mark on the childhood of many
+French people of my generation.&lt;/p&gt;
+&lt;p&gt;This little episode led me to write this blog post, using &lt;em&gt;La Cartoonerie&lt;/em&gt; as a
+sort of case study to talk about &lt;strong&gt;creation games&lt;/strong&gt; (I will define this term
+later) and what makes them unique in my eyes. I will start by explaining
+the context surrounding my re-discovery of this website, and I will compare it
+to other creation games in order to highlight the defining features of creation
+games which makes them so great.&lt;/p&gt;
+&lt;h3 id=&quot;a-website-lost-to-time&quot;&gt;A website lost to time&lt;/h3&gt;
+&lt;p&gt;For a little context, 2019 was the time when the world learned that support for
+Adobe Flash Player in browsers was gonna get dropped, and I was wondering what
+this website (which was based on Flash) had become, and how they were planning
+to handle the end of Flash. After all, maybe they needed some hands to convert
+the tool to HTML5? Perfect for an internship!&lt;/p&gt;
+&lt;p&gt;When searching for it, I stumbled upon forum posts on &lt;em&gt;La Cartoonerie&lt;/em&gt;,
+discussing the end of Flash, and how to deal with it. To my horror, people were
+saying that the owners of the website basically went away with the key, and it
+was impossible for these users to make a transition to HTML5 because they had
+no access to the code, and couldn&#39;t inherit the ownership of the site.&lt;/p&gt;
+&lt;p&gt;Most of the users in this forum post were people who had discovered the website
+when they were a child, but then kept returning to it and creating new things.
+&lt;em&gt;La Cartoonerie&lt;/em&gt; was evidently precious to them.
+This is a sad story, but a lot of popular cartoons made on the website were
+eventually exported to the official &lt;a rel=&quot;external&quot; href=&quot;https://www.youtube.com/@lacartoonerie/videos&quot;&gt;Youtube
+channel&lt;/a&gt;, so those cartoons
+aren&#39;t &lt;a rel=&quot;external&quot; href=&quot;https://fr.wikipedia.org/wiki/Lost_media&quot;&gt;lost media&lt;/a&gt; (yet).&lt;/p&gt;
+&lt;p&gt;Despite me thinking about the website because of the end of Flash and
+rediscovering &lt;em&gt;La Cartoonerie&lt;/em&gt; during this specific period, this post is not
+about the death of web tools and games and how to preserve them and keep them
+usable in the long run. I could also write about this topic, but I&#39;m sure
+others have already said a lot of interesting things about it.&lt;/p&gt;
+&lt;h3 id=&quot;la-cartoonerie-itself&quot;&gt;&lt;em&gt;La Cartoonerie&lt;/em&gt; itself&lt;/h3&gt;
+&lt;p&gt;To start, I would like to give a brief history and description of &lt;em&gt;La
+Cartoonerie&lt;/em&gt;. The history part is mostly for context&#39;s sake, and the
+description will help me define what I mean precisely with the term &lt;em&gt;creation
+game&lt;/em&gt;&quot; in the next section.&lt;/p&gt;
+&lt;p&gt;From what I could find, &lt;em&gt;La Cartoonerie&lt;/em&gt; was created in 2006 by three people
+on their spare time before leaving their jobs to work on it full time&lt;sup class=&quot;footnote-reference&quot;&gt;&lt;a href=&quot;#1&quot;&gt;1&lt;/a&gt;&lt;/sup&gt;.
+They even managed to get contracts with some big french media at some point,
+showing that it was quite popular&lt;sup class=&quot;footnote-reference&quot;&gt;&lt;a href=&quot;#2&quot;&gt;2&lt;/a&gt;&lt;/sup&gt;.
+Since 2010, the website has been managed by the community, and an association
+named LAKASSOCIATION was created in 2017. The association still exists, but is
+probably not active anymore given the death of Flash.&lt;/p&gt;
+&lt;p&gt;The website itself looks like a lot of browser-based multiplayer games of the
+time. The interface was pretty childish but usable, I remember that you could
+sometimes got some floating bills that rewarded you with in-game money when you
+clicked on them.&lt;/p&gt;
+&lt;figure class=&quot;centered&quot;&gt;
+&lt;img src=&quot;screenshot.png&quot; class=&quot;centered_img&quot; style=&quot;width:100%&quot;
+     alt=&quot;La Cartoonerie main page in 2019&quot;
+/&gt;
+&lt;figcaption class=&quot;caption&quot;&gt;&lt;i&gt;La Cartoonerie&lt;/i&gt;&#39;s main page in 2019.&lt;figcaption/&gt;
+&lt;/figure&gt;
+&lt;p&gt;There was of course the &quot;theater&quot; where you could go watch some new popular
+cartoons, or the new episode of a show you were following. In particular, I
+remember a series named &quot;Lonely Vampire&quot; which you can find on Youtube&lt;sup class=&quot;footnote-reference&quot;&gt;&lt;a href=&quot;#3&quot;&gt;3&lt;/a&gt;&lt;/sup&gt;. It
+looks pretty cheap when watching it now, but trust me, making these animations
+must have taken the author countless hours given the tools available, and when
+I was a kid, I couldn&#39;t imagine ever being able to do something like that (I
+still don&#39;t). I will talk about this specific aspect of &lt;em&gt;La Cartoonerie&lt;/em&gt; and
+creation games in general in another section.&lt;/p&gt;
+&lt;p&gt;But the real &lt;strong&gt;heart&lt;/strong&gt; of this website was the cartoon editor. It&#39;s made with
+Flash, so it is laggy, and it gets more and more laggy as you add stuff to the
+scene. The user interface is a bit hard to use if you&#39;re clumsy like me, and obviously,
+since all of this is targeted at children, it&#39;s pretty limited. But these
+limitations are what makes everything interesting right? This is a theme that
+really speaks to me and is related to my &lt;a href=&quot;https://raphalex46.github.io/blog/these-boots/&quot;&gt;last
+post&lt;/a&gt;. We will get to that later. To be accurate,
+there actually was multiple different modes you could choose in the editor: a
+simplified mode allowing everyone to make simple cartoons easily, and an
+advanced mode giving more control to more experienced users.&lt;/p&gt;
+&lt;p&gt;Once in the editor, you could switch between different tools: the &quot;casting&quot; tool
+for creating and editing characters; the &quot;sets&quot; for creating and editing backgrounds
+for your cartoon; and finally, the &quot;shooting&quot; tool where the actual animation
+work happened, bringing your characters and decors to life.
+The animation tool was somewhat simplified, but had pretty much everything you
+would expect: you could move the character&#39;s joints and change object
+properties such as scale, transform, rotation, etc. Of course,
+&lt;a rel=&quot;external&quot; href=&quot;https://en.wikipedia.org/wiki/Key_frame&quot;&gt;keyframes&lt;/a&gt; could be inserted in a
+timeline, and the animation engine would then do an interpolation between those
+keyframes, giving us... Animations! The editor also provided you with basic
+animations like walking, running, moving lips for characters, etc. For audio,
+you could upload your own files or use provided sound effects and music. All
+dialogue was handled with speech bubbles like in a comic, and &lt;em&gt;voilà&lt;/em&gt;! That&#39;s
+pretty much everything you could do in this editor.&lt;/p&gt;
+&lt;figure class=&quot;centered&quot;&gt;
+&lt;img src=&quot;editor.jpg&quot; class=&quot;centered_img&quot; style=&quot;width:100%&quot;
+     alt=&quot;La Cartoonerie&#39;s animation editor.&quot;
+/&gt;
+&lt;figcaption class=&quot;caption&quot;&gt;&lt;i&gt;La Cartoonerie&lt;/i&gt;&#39;s animation editor (&lt;a href=&quot;https://www.jeux-alternatifs.com/La-Cartoonerie-jeu878_generale_1_1.html&quot;&gt;source&lt;/a&gt;).&lt;figcaption/&gt;
+&lt;/figure&gt;
+&lt;h3 id=&quot;creation-games&quot;&gt;Creation games&lt;/h3&gt;
+&lt;p&gt;Now, what is a &lt;em&gt;creation game&lt;/em&gt; then?&lt;/p&gt;
+&lt;p&gt;I&#39;m not using the term &quot;creative game&quot; as that could mean a game that itself is
+creative. To me, creation games are centered around creation, and creating
+something, be it music, animations, games, etc. is the central part. They are
+often presented as games, but usually are a lot closer to actual tools.&lt;/p&gt;
+&lt;p&gt;Many games allow players to create. Outside of creation games, games often
+include level editors. I&#39;m thinking of &lt;em&gt;Super Mario Maker&lt;/em&gt; or
+&lt;em&gt;Portal 2&lt;/em&gt; for example. Here, players can express themselves through the
+level editor, and the community efforts always result in great levels,
+enhancing the experience of everyone, and allowing players to get a
+taste of what level design is like. I&#39;m drawing a line between these
+types of editors and creation games, as in this case, the creativity
+of the players is always bounded by the limits and rules of the original
+game. A user-made level in &lt;em&gt;Super Mario Maker&lt;/em&gt; will always conform to the
+rules of a &lt;em&gt;Mario&lt;/em&gt; game, even if many levels are very creative and
+stretch the game system to its limits. &lt;em&gt;Portal 2&lt;/em&gt; is a bit more permissive,
+but stays a bit limited (especially if we only consider community levels made
+with the in-game editor).&lt;/p&gt;
+&lt;p&gt;Some games with level editors get much closer to creation games without being
+full-on creation games. I would say these games (or these games&#39; map editors)
+are on the blurry frontier between normal games and creation games.
+I&#39;m thinking about real time strategy (RTS) games such as &lt;em&gt;Starcraft II&lt;/em&gt; or
+&lt;em&gt;Warcraft III&lt;/em&gt;. These games offer map editors so complete that people actually
+actually created entirely different games in them, stretching the limits of
+the engine to the maximum. For instance, people made an MMORPG-style game
+in the &lt;em&gt;Starcraft II&lt;/em&gt; arcade&lt;sup class=&quot;footnote-reference&quot;&gt;&lt;a href=&quot;#4&quot;&gt;4&lt;/a&gt;&lt;/sup&gt;, and even shooter games&lt;sup class=&quot;footnote-reference&quot;&gt;&lt;a href=&quot;#5&quot;&gt;5&lt;/a&gt;&lt;/sup&gt;. The fact that
+&lt;em&gt;DotA&lt;/em&gt; was originally a custom map for &lt;em&gt;Warcraft III&lt;/em&gt;, which eventually
+gave birth to the whole MOBA genre of games, is proof of the crazy
+possibilities these in-game editors provide. We could also mention
+&lt;em&gt;Couter Strike&lt;/em&gt; which was originally a mod of &lt;em&gt;Half Life&lt;/em&gt;, but since
+this is a mod, I believe it&#39;s a little different to something made
+entirely in an in-game editor. These games with incredibly advanced editors
+close the gap to creation games, but with that said, it would
+be a stretch to call them creation games, because the main focus
+of these games, their goal, is not creation. These games were made
+as strategy games, their whole purpose is not about creating and sharing
+custom maps, even though they provide the tools to do so.&lt;/p&gt;
+&lt;p&gt;This brings me to actual creation games. The examples I want to take for this
+section are &lt;em&gt;Flipnote Studio&lt;/em&gt;&lt;sup class=&quot;footnote-reference&quot;&gt;&lt;a href=&quot;#6&quot;&gt;6&lt;/a&gt;&lt;/sup&gt; and &lt;em&gt;Dreams&lt;/em&gt;&lt;sup class=&quot;footnote-reference&quot;&gt;&lt;a href=&quot;#7&quot;&gt;7&lt;/a&gt;&lt;/sup&gt;. Those are games that are
+specifically centered around the act of creating stuff: flipbook-style
+animations in the case of &lt;em&gt;Flipnote&lt;/em&gt; (which is also a game of my childhood),
+and games in the case of &lt;em&gt;Dreams&lt;/em&gt;. Creations can then be shared with the
+community, and even improved-on by other users in some cases. &lt;em&gt;La Cartoonerie&lt;/em&gt;&#39;s
+central focus as a creation game, is on the creation of cartoons. As a
+web-based creation game, I think &lt;em&gt;La Cartoonerie&lt;/em&gt; is a bit more accessible
+to everyone, and the user interface is less limited than with a DS screen or
+a &lt;em&gt;Playstation&lt;/em&gt; controller.&lt;/p&gt;
+&lt;p&gt;The reason I love creation games is that they allow users with no prior skills
+to create music, games, art, animations, etc. But these games are different
+to traditional tools because they still need to pass as games, and not just
+&lt;em&gt;software&lt;/em&gt;. In fact, I believe they fall on a spectrum according to how simple
+or how complex they are, and how much or how little control they provide users.&lt;/p&gt;
+&lt;h3 id=&quot;complexity-and-features-in-creation-games&quot;&gt;Complexity and features in creation games&lt;/h3&gt;
+&lt;p&gt;In their quest to make creation accessible to everyone, creation games
+need to determine how much or how little control and features they provide the
+users. This choice is closely related to the complexity of the final tool: more
+control and features means more choices to be made for the user, more menus,
+more stuff to think about; less features means a simpler, but more limited tool.
+In both cases, too much complexity or too much simplicity can prevent non-expert
+users from making what they want. I will try to illustrate this with &lt;em&gt;Flipnote&lt;/em&gt;
+and &lt;em&gt;Dreams&lt;/em&gt;.&lt;/p&gt;
+&lt;p&gt;I love &lt;em&gt;Flipnote&lt;/em&gt;, but I believe it falls in the category of creation games
+that are &lt;strong&gt;too&lt;/strong&gt; simple. Few creation games get simpler than &lt;em&gt;Flipnote&lt;/em&gt;: you
+can draw with your DSi stylus, creating animation frames, you have access to
+two different layers and two different colors, and that&#39;s pretty much it. No
+joints, no keyframes, no other feature. This is cool, but it is so simplistic
+that it pretty much reduces your ability to make a cool animation to your
+ability to draw. If you can draw and animate pretty well by hand, you&#39;ll be
+able to make cool animations. If you can&#39;t, you&#39;re screwed. It&#39;s just a
+flipbook in the end.&lt;/p&gt;
+&lt;figure class=&quot;centered&quot;&gt;
+&lt;img src=&quot;flipnote.jpg&quot; class=&quot;centered_img&quot; style=&quot;height:100%&quot;
+     alt=&quot;Flipnote Studio user interface&quot;
+/&gt;
+&lt;figcaption class=&quot;caption&quot;&gt;&lt;i&gt;Flipnote Studio&lt;/i&gt; user interface (&lt;a
+href=&quot;https://www.nintendoworldreport.com/feature/22886/2009-the-games-we-loved-flipnote-studio&quot;&gt;source&lt;/a&gt;).&lt;figcaption/&gt;
+&lt;/figure&gt;
+&lt;p&gt;I haven&#39;t played &lt;em&gt;Dreams&lt;/em&gt; a lot, but to me, it&#39;s the opposite. &lt;em&gt;Dreams&lt;/em&gt; offers
+a huge amount of features and stuff to do: you can make 3D models, music,
+logic, etc. Everything needed to make a video game. For example, you don&#39;t need
+to know how to code to make logic in &lt;em&gt;Dreams&lt;/em&gt;: you can make logic circuits
+using blocks, in a kind of visual programming language similar to &lt;em&gt;Scratch&lt;/em&gt;.
+It&#39;s a bit more difficult for graphics, but since everyone has to use a
+&lt;em&gt;Playstation&lt;/em&gt; controller, learning to make 3D models in &lt;em&gt;Dreams&lt;/em&gt; becomes
+a skill on its own, and that&#39;s the thing: &lt;em&gt;Dreams&lt;/em&gt; contains so many
+features, so many things, it offers so much control, that in order to
+make something really interesting, you have to become skilled. In this
+case, you don&#39;t have to become skilled in 3D modeling or programming on their
+own, but you have to become good at using the &lt;em&gt;Dreams&lt;/em&gt; editor itself.&lt;/p&gt;
+&lt;p&gt;I would say those are the two extremes of creation games: in the first case, the tool
+is so simple that the limiting factor becomes the ability of users in a specific
+skill like drawing; in the second case, users have to train their ability to use
+the tool itself.&lt;/p&gt;
+&lt;p&gt;In my opinion, &lt;em&gt;La Cartoonerie&lt;/em&gt; falls in a bit more balanced spot. It is closer
+to &lt;em&gt;Dreams&lt;/em&gt; than it is to &lt;em&gt;Flipnote&lt;/em&gt;, but the tool itself is much more limited,
+resulting in a much shorter learning curve. As an animation tool, it differs
+from &lt;em&gt;Flipnote&lt;/em&gt; by imposing its own way of making characters, backgrounds,
+and animations. You could say it has its own &lt;em&gt;language&lt;/em&gt;, which brings me
+to my last point.&lt;/p&gt;
+&lt;h3 id=&quot;the-language-of-a-creation-game&quot;&gt;The language of a creation game&lt;/h3&gt;
+&lt;p&gt;Since creation games provide their own specific tools that the users must use,
+they become kind of a unique vocabulary.&lt;/p&gt;
+&lt;p&gt;I explained in the last section that I believe &lt;em&gt;La Cartoonerie&lt;/em&gt; sits in a sweet
+spot in terms of complexity and features. This also makes its &lt;em&gt;language&lt;/em&gt; the
+most interesting out of our three examples. Since &lt;em&gt;Flipnote&lt;/em&gt; simply relies on
+the user&#39;s drawing skills for making nice animations, its language is quite
+limited. The defining features of &lt;em&gt;Flipnote&lt;/em&gt;&#39;s language are probably the
+limited colors and brushes available, and the audio which is always recorded
+through the console&#39;s microphone. For &lt;em&gt;Dreams&lt;/em&gt;, I would argue that it offers so
+many features that its language is too complex. You can see that a game was
+made in &lt;em&gt;Dreams&lt;/em&gt; when you play it, but it&#39;s very difficult to figure out
+exactly how the creator has made it. &lt;em&gt;La Cartoonerie&lt;/em&gt;, sitting in the sweet
+spot of complexity and features offers the most balanced language for a
+creation game out of the three I presented.&lt;/p&gt;
+&lt;p&gt;Most people who watch movies are not movie directors, and most people who read
+books are not writers themselves. However, most people watching cartoons on &lt;em&gt;La
+Cartoonerie&lt;/em&gt; have tried to make one themselves because it&#39;s the whole purpose
+of the website. A director watching a movie will probably think about it in a
+very different way compared to someone who has never touched a camera. The same
+goes for these cartoons: when you know how the characters are made and how the
+editor works, you can understand how the creator made certain effects, you can
+get an idea of the tricks they used when they inevitably have to go beyond the
+limitations of the tool. Maybe they used a built-in object from the game but
+changed its color and scaled it so that it looks like something else.&lt;/p&gt;
+&lt;p&gt;Going back to &quot;Lonely Vampire&quot;, I don&#39;t remember details of the story or
+characters, but I do remember some of the tricks used in the show. For example,
+in the first episode, the main character looks at a photograph of her mother.
+But the photograph is, of course, just a scaled down version of an actual
+character, and since there is no way of stopping the character from blinking
+automatically, the person in the photograph blinks. It looks a bit stupid, but
+it&#39;s a detail that you can understand only if you played around with the editor
+yourself.&lt;/p&gt;
+&lt;figure class=&quot;centered&quot;&gt;
+&lt;img src=&quot;blinking.gif&quot; class=&quot;centered_img&quot; style=&quot;width:100%&quot;
+     alt=&quot;Characters in La Cartoonerie automatically blink, so this character which is actually a photograph, blinks&quot;
+/&gt;
+&lt;figcaption class=&quot;caption&quot;&gt;Characters in &lt;i&gt;La Cartoonerie&lt;/i&gt; automatically blink, so this character which is actually a photograph, blinks (&lt;a href=&quot;https://www.youtube.com/watch?v=K7TNQmVW9Pw&quot;&gt;source&lt;/a&gt;).&lt;figcaption/&gt;
+&lt;/figure&gt;
+&lt;p&gt;The blinking character is in the end an artifact resulting from the
+limitations of the editor, but these limitations are much more interesting when
+they force the authors to make creative decisions to go around them. I remember
+thinking &quot;wow, that must be so hard!&quot; when seeing cartoons with actual animated
+fingers: since the characters have no fingers but just have a ball for a hand,
+the cartoon creators had to come up with a solution which usually involved
+scaled rectangles making up the phalanges.&lt;/p&gt;
+&lt;figure class=&quot;centered&quot;&gt;
+&lt;img src=&quot;hands.gif&quot; class=&quot;centered_img&quot; style=&quot;width:100%&quot;
+     alt=&quot;A hand in a cartoon. It is made using different shapes.&quot;
+/&gt;
+&lt;figcaption class=&quot;caption&quot;&gt;A hand made with multiple scaled objects. Kinda creepy, but it&#39;s a cartoon about vampires (&lt;a href=&quot;https://www.youtube.com/watch?v=K7TNQmVW9Pw&quot;&gt;source&lt;/a&gt;).&lt;figcaption/&gt;
+&lt;/figure&gt;
+&lt;h3 id=&quot;leaving-no-one-behind&quot;&gt;Leaving no one behind&lt;/h3&gt;
+&lt;p&gt;I wanted to write this post about creation games to highlight their most
+interesting aspect in my opinion: allowing everybody to create art (games,
+animation, music, etc.). I wanted to show that the accomplishment of this goal
+depends greatly on the subtle balance of complexity and features that are
+provided in the game (or tool), this fine balance is what makes it really hard
+to make a great creation game. I took &lt;em&gt;La Cartoonerie&lt;/em&gt; as an example because I
+believe it is (was) a well balanced creation game, but also because it&#39;s a
+part of my childhood and French internet history, and I wanted to pay some sort
+of homage to it. That being said, &lt;em&gt;Flipnote&lt;/em&gt; and &lt;em&gt;Dreams&lt;/em&gt; are great creation
+games in their own right: they are pretty well balanced in the sense that they
+are much easier to use for people who know nothing about game development or
+animation than &quot;real&quot; animation software or &quot;real&quot; game engines. I think
+&lt;em&gt;La Cartoonerie&lt;/em&gt; achieves a slightly better balance, and thus is able
+(in theory) to reach more people (obviously, in practice it didn&#39;t).&lt;/p&gt;
+&lt;p&gt;The design choices of the creation game are what lead to its specific
+&lt;em&gt;language&lt;/em&gt;. When the balance of features / complexity is done correctly, it
+means that more people can engage in the creation tool, and the language
+grows in significance and importance within the ecosystem of the game.
+&lt;em&gt;Flipnote&lt;/em&gt; and &lt;em&gt;Dreams&lt;/em&gt; obviously have their own language as well (i.e. the
+limited colors in &lt;em&gt;Flipnote&lt;/em&gt;), but in the case of &lt;em&gt;Flipnote&lt;/em&gt;, its simplicity
+makes the language closer to the language of hand-drawn animations, while
+the language of &lt;em&gt;Dreams&lt;/em&gt; is specific to &lt;em&gt;Dreams&lt;/em&gt;, but it&#39;s so large that
+it makes it much harder to engage with.&lt;/p&gt;
+&lt;p&gt;In the end, creation games give us a glimpse of a world where everyone watching
+a movie is a director, where everyone playing a game is a game designer. They
+create a small bubble with its own language, limiting the amount of things that
+can be done, but making the amount of knowledge needed for a deeper
+understanding of the creations much lower than in the &quot;real world&quot;. A good
+creation game leaves no one behind when it comes to their own creations and
+deeper understanding of the creations of others, and that&#39;s what makes them
+special.&lt;/p&gt;
+&lt;hr /&gt;
+&lt;div class=&quot;footnote-definition&quot; id=&quot;1&quot;&gt;&lt;sup class=&quot;footnote-definition-label&quot;&gt;1&lt;/sup&gt;
+&lt;p&gt;&lt;a rel=&quot;external&quot; href=&quot;https://web.archive.org/web/20070206105413/http://www.lacartoonerie.com/home/pages/about_presentation.php&quot;&gt;&lt;em&gt;La Cartoonerie&lt;/em&gt; archived page&lt;/a&gt;.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class=&quot;footnote-definition&quot; id=&quot;2&quot;&gt;&lt;sup class=&quot;footnote-definition-label&quot;&gt;2&lt;/sup&gt;
+&lt;p&gt;&lt;a rel=&quot;external&quot; href=&quot;https://www.linkedin.com/in/alexisgodais/details/experience/?locale=fr_FR&quot;&gt;Alexis Godais&#39;s LinkedIn profile&lt;/a&gt;.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class=&quot;footnote-definition&quot; id=&quot;3&quot;&gt;&lt;sup class=&quot;footnote-definition-label&quot;&gt;3&lt;/sup&gt;
+&lt;p&gt;&lt;a rel=&quot;external&quot; href=&quot;https://www.youtube.com/watch?v=K7TNQmVW9Pw&quot;&gt;Lonely Vampire by Kristalia&lt;/a&gt;.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class=&quot;footnote-definition&quot; id=&quot;4&quot;&gt;&lt;sup class=&quot;footnote-definition-label&quot;&gt;4&lt;/sup&gt;
+&lt;p&gt;&lt;a rel=&quot;external&quot; href=&quot;https://starcraft.fandom.com/wiki/StarCraft_Universe&quot;&gt;Starcraft Universe page on the Starcraft fandom wiki&lt;/a&gt;.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class=&quot;footnote-definition&quot; id=&quot;5&quot;&gt;&lt;sup class=&quot;footnote-definition-label&quot;&gt;5&lt;/sup&gt;
+&lt;p&gt;&lt;a rel=&quot;external&quot; href=&quot;https://sc2arcade.com/map/1/203432/&quot;&gt;Big Battlefield page on sc2arcade.com&lt;/a&gt;.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class=&quot;footnote-definition&quot; id=&quot;6&quot;&gt;&lt;sup class=&quot;footnote-definition-label&quot;&gt;6&lt;/sup&gt;
+&lt;p&gt;&lt;a rel=&quot;external&quot; href=&quot;https://en.wikipedia.org/wiki/Flipnote_Studio&quot;&gt;Flipnote Studio Wikipedia page&lt;/a&gt;.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class=&quot;footnote-definition&quot; id=&quot;7&quot;&gt;&lt;sup class=&quot;footnote-definition-label&quot;&gt;7&lt;/sup&gt;
+&lt;p&gt;&lt;a rel=&quot;external&quot; href=&quot;https://en.wikipedia.org/wiki/Dreams_(video_game)&quot;&gt;Dreams Wikipedia page&lt;/a&gt;.&lt;/p&gt;
+&lt;/div&gt;
+</content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>These Boots - When censorship adds a new dimension to music</title>
+        <published>2024-11-01T00:00:00+00:00</published>
+        <updated>2024-11-01T00:00:00+00:00</updated>
+        
+        <author>
+          <name>Raphaël Colin</name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://raphalex46.github.io/blog/these-boots/"/>
+        <id>https://raphalex46.github.io/blog/these-boots/</id>
+        
+        <content type="html" xml:base="https://raphalex46.github.io/blog/these-boots/">&lt;p&gt;I remember the first time I heard Megadeth&#39;s cover of &quot;&lt;strong&gt;These Boots Are Made
+for Walkin&#39;&lt;/strong&gt;&quot; from their first album &quot;&lt;strong&gt;Killing Is My Business... And Business
+Is Good!&lt;/strong&gt;&quot;.&lt;/p&gt;
+&lt;figure class=&quot;centered&quot;&gt;
+&lt;img src=&quot;kimb.jpg&quot; class=&quot;centered_img&quot;
+     alt=&quot;Killing Is My Business original album cover&quot;
+/&gt;
+&lt;figcaption class=&quot;caption&quot;&gt;Killing Is My Business original album cover.&lt;figcaption/&gt;
+&lt;/figure&gt;
+&lt;h3 id=&quot;the-song-and-its-versions&quot;&gt;The song and its versions&lt;/h3&gt;
+&lt;p&gt;It was the version on Spotify at the time (which has now been removed in favor
+of the 2018 remaster). I was completely caught off-guard by the sudden bleeping
+of the lyrics in the middle of the freaking song. I thought at first that it
+was intentional, and just part of the song, as it seemed to fit with Dave
+Mustaine and Megadeth&#39;s rebellious and &lt;em&gt;immature&lt;/em&gt; vibe at the time. As you will
+see, I was &lt;em&gt;kind of&lt;/em&gt; right.&lt;br/&gt;
+You can find this version &lt;a rel=&quot;external&quot; href=&quot;https://youtu.be/XiBc5LBPVck&quot;&gt;here&lt;/a&gt; on YouTube now
+that it&#39;s been removed from Spotify. I actually recommend you listen to this
+version first, before any of the other ones.&lt;/p&gt;
+&lt;p&gt;After searching for a bit, I could quickly find the actual &lt;a rel=&quot;external&quot; href=&quot;https://youtu.be/8nj71ciYbwoof&quot;&gt;original
+version&lt;/a&gt; of the cover, with no bleeping. There
+even exists a &lt;a rel=&quot;external&quot; href=&quot;https://open.spotify.com/track/6swRltvx9tD1oMfTFoVJXN?si=5bdc5ff6c45d46a1&quot;&gt;live version on
+Spotify&lt;/a&gt;.&lt;br/&gt;
+For the sake of completeness, there also exists a &lt;a rel=&quot;external&quot; href=&quot;https://youtu.be/BNNob42zlto&quot;&gt;1987
+version&lt;/a&gt; that was recorded for the movie
+&quot;&lt;a rel=&quot;external&quot; href=&quot;https://en.wikipedia.org/wiki/Dudes_(film)&quot;&gt;Dudes&lt;/a&gt;&quot;. This is, funnily
+enough, the last studio recording made by the original Megadeth line-up&lt;sup class=&quot;footnote-reference&quot;&gt;&lt;a href=&quot;#1&quot;&gt;1&lt;/a&gt;&lt;/sup&gt;, as
+their 1988 album &quot;&lt;strong&gt;So Far, So Good... So What!&lt;/strong&gt;&quot; would feature a new drummer
+and a new guitarist.&lt;/p&gt;
+&lt;p&gt;The song itself is absolutely great. It&#39;s simply the original song, infused
+with &lt;strong&gt;Killing Is My Business&lt;/strong&gt; energy. I love the bass line and the raw energy
+of the lead parts is pure 80s Megadeth. It&#39;s fast and raw, it&#39;s simply perfect.
+The lyrics, in classic Megadeth fashion, have been altered to be more vulgar,
+some would say &lt;em&gt;immature&lt;/em&gt;.&lt;br/&gt;
+This is how &quot;&lt;em&gt;something you call love but confess&lt;/em&gt;&quot;
+became &quot;&lt;em&gt;something you call love but I call sex&lt;/em&gt;&quot;, and how &quot;&lt;em&gt;and now someone else
+is getting all your best&lt;/em&gt;&quot; became &quot;&lt;em&gt;and now someone else can kiss your ass&lt;/em&gt;&quot;.&lt;/p&gt;
+&lt;p&gt;The song — especially the bleeped version — has been living rent-free in my
+head ever since. I&#39;ll first explain why the bleeped version came into existence,
+and then why I find it so great.&lt;/p&gt;
+&lt;h3 id=&quot;lee-hazlewood-controversy&quot;&gt;Lee Hazlewood &quot;controversy&quot;&lt;/h3&gt;
+&lt;p&gt;The guy who wrote the song, Lee Hazlewood, didn&#39;t find the &lt;em&gt;immature&lt;/em&gt; take to
+be funny, but apparently found it &quot;vile and offensive&quot;&lt;sup class=&quot;footnote-reference&quot;&gt;&lt;a href=&quot;#2&quot;&gt;2&lt;/a&gt;&lt;/sup&gt;.&lt;br/&gt;&lt;/p&gt;
+&lt;p&gt;Threatened by legal action, the band didn&#39;t decide to exclude the song from
+the 2002 remaster of their debut album, they also didn&#39;t decide to re-record
+the song with the unaltered lyrics, or to simply mute the offending parts. &lt;br/&gt;
+All of these options would have been perfectly fine, but this is Megadeth we&#39;re
+talking about, and their choice was to make the infamous bleeped version.&lt;/p&gt;
+&lt;p&gt;They did finally re-record a version with unaltered lyrics on the 2018 remaster
+of the album. They kind of managed to mix Dave Mustaine&#39;s current voice with
+his 80s voice from the original recording. It&#39;s kind of weird and it kind
+of works at the same time in my opinion, but let&#39;s not lose track of our main
+subject here.&lt;/p&gt;
+&lt;p&gt;Even though it was the first time, it wouldn&#39;t be the only time Megadeth
+created a cover featuring altered lyrics.&lt;/p&gt;
+&lt;h3 id=&quot;other-megadeth-covers-at-the-time&quot;&gt;Other Megadeth covers at the time&lt;/h3&gt;
+&lt;p&gt;By the time Hazlewood realized that he hated the Megadeth version, Megadeth had
+already done other covers in their own style in their 2nd and 3rd albums.&lt;/p&gt;
+&lt;p&gt;&quot;&lt;strong&gt;I Ain&#39;t Superstitious&lt;/strong&gt;&quot;, covered in &quot;&lt;strong&gt;Peace Sells... But Who&#39;s Buying?&lt;/strong&gt;&quot;,
+is another great Megadeth-infused track, with crazy alternating guitar solos
+and altered lyrics,
+that the original artist — Willie Dixon — apparently found to be great&lt;sup class=&quot;footnote-reference&quot;&gt;&lt;a href=&quot;#3&quot;&gt;3&lt;/a&gt;&lt;/sup&gt;.&lt;/p&gt;
+&lt;p&gt;Their next album, &quot;&lt;strong&gt;So Far, So Good... So What!&lt;/strong&gt;&quot;, features a cover of the
+&lt;strong&gt;Sex Pistols&lt;/strong&gt; song &quot;&lt;strong&gt;Anarchy In The U.K.&lt;/strong&gt;&quot;, also with altered lyrics.
+The altered lyrics in this one are actually a consequence of the band just
+guessing the lyrics from the recording.&lt;br/&gt;
+Even though they managed to get Steve Jones to play on the track, it didn&#39;t
+stop the singer of the Sex Pistols from saying the cover was &quot;a bunch of
+rubbish&quot;&lt;sup class=&quot;footnote-reference&quot;&gt;&lt;a href=&quot;#4&quot;&gt;4&lt;/a&gt;&lt;/sup&gt;. It apparently wasn&#39;t bad enough rubbish to make them want to
+take legal action against Mustaine&#39;s crew though...&lt;/p&gt;
+&lt;p&gt;I don&#39;t know why Hazlewood was so mad that he thought the cover deserved to
+be wiped from existence, but I&#39;m kind of glad that he did, as I will try to
+explain.&lt;/p&gt;
+&lt;h3 id=&quot;why-i-love-the-censored-version&quot;&gt;Why I love the censored version&lt;/h3&gt;
+&lt;p&gt;I mentioned earlier that Megadeth could have chosen to do a number of things
+in response to the legal threats: removing the song, muting parts of the lyrics,
+changing the lyrics... And those options are actually what&#39;s often done
+in music censorship. For example &lt;strong&gt;Boris Vian&lt;/strong&gt;&#39;s song, &quot;&lt;strong&gt;Le Déserteur&lt;/strong&gt;&quot;
+has had its lyrics altered, &lt;em&gt;and&lt;/em&gt; was banned for a while&lt;sup class=&quot;footnote-reference&quot;&gt;&lt;a href=&quot;#5&quot;&gt;5&lt;/a&gt;&lt;/sup&gt;.&lt;/p&gt;
+&lt;p&gt;They decided to bleep the altered parts of the lyrics, and I will try to
+explain here why I think this is an interesting artistic decision. Keep in mind
+that I don&#39;t know &lt;em&gt;precisely&lt;/em&gt; why the band chose to do things that way, this is
+just my interpretation on why I find it great.&lt;/p&gt;
+&lt;h4 id=&quot;protesting-censorship&quot;&gt;Protesting censorship&lt;/h4&gt;
+&lt;p&gt;I think the main reason they decided to go for this approach is to make fun of
+music censorship. Adding huge bleeps in the middle of a song is absolutely
+ridiculous. Somehow, it sounds even more ridiculous when it&#39;s part of the mix
+like in this case (the whole track isn&#39;t censored, only the vocals). If Lee
+Hazlewood thought that the cover was a perversion of the original, adding bleeps
+in the middle of the lyrics doesn&#39;t seem like a way to restore its purity.
+If anything, it makes the song even more &lt;em&gt;vile&lt;/em&gt;.&lt;br/&gt;
+The chorus is unchanged, which makes it pretty easy to figure out that the song
+is a cover of Hazlewood&#39;s track, but the bleeps will make you wonder: &quot;what the
+hell is going on around here?&quot;, and if you search for a bit like I did, you will
+find out about the story. This wouldn&#39;t have been possible with more &lt;em&gt;subtle&lt;/em&gt;
+types of censorship.&lt;/p&gt;
+&lt;h4 id=&quot;exaggeration-of-vulgarity&quot;&gt;Exaggeration of vulgarity&lt;/h4&gt;
+&lt;p&gt;The other reason I love the bleeps is that they manage to exacerbate the
+vulgarity of the altered lyrics. Indeed, when you hear the bleeps, your mind
+fills the blanks, and since bleeps are typically used to cover up quite nasty
+stuff, you will almost always come to the conclusion that Dave is singing crazy
+profanities.&lt;br/&gt;
+If you&#39;re like me and you listened to the censored version first, you must
+have been pretty disappointed when hearing the uncensored one, as the lyrics
+aren&#39;t &lt;strong&gt;that&lt;/strong&gt; obscene (or maybe I just have a dirty mind).&lt;br/&gt;
+The ridiculousness of bleeps and the exaggeration of the perceived vulgarity of
+the lyrics through censorship overall make this version of the song really
+funny to me.&lt;/p&gt;
+&lt;h2 id=&quot;added-depth-through-limitation&quot;&gt;Added depth through limitation&lt;/h2&gt;
+&lt;p&gt;To conclude, maybe this is a bit of a stretch, but I&#39;m a strong believer in the
+idea that limitation is a great fuel for creation. I think this applies to art,
+but also to engineering, programming, etc. For example, I&#39;m fascinated by the
+efforts that went into creating old Nintendo games like &lt;strong&gt;Super Mario Bros.&lt;/strong&gt;,
+and how the technical limitations of the consoles shaped the final products&lt;sup class=&quot;footnote-reference&quot;&gt;&lt;a href=&quot;#6&quot;&gt;6&lt;/a&gt;&lt;/sup&gt;.&lt;br/&gt;
+I think you could agree that the threat of legal action constitutes a limitation
+in some way: the band had to make a decision about their song, with this new
+constraint. This led to the censored version, and as you&#39;ve understood by
+now, I believe it added a new dimension, a new depth to the track, although
+I&#39;m glad that the original cover is still around to be listened to.&lt;br/&gt;
+I highly recommend that you check out this song if you haven&#39;t already, and also
+take a listen at some of the other covers done by Megadeth! They&#39;ve done
+great covers of &lt;strong&gt;Paranoid&lt;/strong&gt;, &lt;strong&gt;No More Mr. Nice Guy&lt;/strong&gt;, and &lt;strong&gt;Melt The Ice Away&lt;/strong&gt;
+— one of my personal favorites — to cite a few.&lt;br/&gt;
+I hope that this little blog post leaves you thinking about how censorship can
+shape music and art in general, for the &lt;em&gt;better&lt;/em&gt;, or (and let&#39;s be realistic,
+this is most often the case) for the &lt;em&gt;worst&lt;/em&gt;.&lt;/p&gt;
+&lt;hr /&gt;
+&lt;div class=&quot;footnote-definition&quot; id=&quot;1&quot;&gt;&lt;sup class=&quot;footnote-definition-label&quot;&gt;1&lt;/sup&gt;
+&lt;p&gt;&lt;a rel=&quot;external&quot; href=&quot;https://www.sonicperspectives.com/news/former-megadeth-members-unite-to-honor-the-legacy-of-drummer-gar-samuelson/&quot;&gt;Sonic Perspectives article&lt;/a&gt; mentioning the 1987 recording.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class=&quot;footnote-definition&quot; id=&quot;2&quot;&gt;&lt;sup class=&quot;footnote-definition-label&quot;&gt;2&lt;/sup&gt;
+&lt;p&gt;&lt;a rel=&quot;external&quot; href=&quot;https://blabbermouth.net/news/megadeth-s-killing-is-my-business-digipack-lp-miniature-cd-available&quot;&gt;A Blabbermouth article&lt;/a&gt;
+mentioning Hazlewood&#39;s comments, though I couldn&#39;t find the direct source.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class=&quot;footnote-definition&quot; id=&quot;3&quot;&gt;&lt;sup class=&quot;footnote-definition-label&quot;&gt;3&lt;/sup&gt;
+&lt;p&gt;&lt;a rel=&quot;external&quot; href=&quot;https://www.revolvermag.com/music/10-things-you-didnt-know-about-megadeths-peace-sells-whos-buying/&quot;&gt;A Revolver article&lt;/a&gt; mentioning Dixon&#39;s comments, although I couldn&#39;t find the direct source either.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class=&quot;footnote-definition&quot; id=&quot;4&quot;&gt;&lt;sup class=&quot;footnote-definition-label&quot;&gt;4&lt;/sup&gt;
+&lt;p&gt;&lt;a rel=&quot;external&quot; href=&quot;https://www.ultimate-guitar.com/news/general_music_news/david_ellefson_recalls_sex_pistols_frontman_calling_megadeths_anarchy_in_the_uk_cover_bunch_of_rubbish_talks_how_guitarist_steve_jones_behaved_during_collab.html&quot;&gt;Ultimate Guitar article&lt;/a&gt; about the &quot;Anarchy In The U.K.&quot; cover.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class=&quot;footnote-definition&quot; id=&quot;5&quot;&gt;&lt;sup class=&quot;footnote-definition-label&quot;&gt;5&lt;/sup&gt;
+&lt;p&gt;&lt;a rel=&quot;external&quot; href=&quot;https://en.wikipedia.org/wiki/Le_D%C3%A9serteur_(song)&quot;&gt;&quot;Le Déserteur&quot; Wikipedia article&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class=&quot;footnote-definition&quot; id=&quot;6&quot;&gt;&lt;sup class=&quot;footnote-definition-label&quot;&gt;6&lt;/sup&gt;
+&lt;p&gt;If you&#39;re interested in this topic like I am, I can only suggest you take a look at the great YouTube channel &lt;a rel=&quot;external&quot; href=&quot;https://www.youtube.com/@RGMechEx/featured&quot;&gt;Retro Game Mechanics Explained&lt;/a&gt;.&lt;/p&gt;
+&lt;/div&gt;
+</content>
+        
+    </entry>
+</feed>

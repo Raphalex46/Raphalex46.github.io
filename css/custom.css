@@ -1,0 +1,34 @@
+.floating_img_right {
+  margin-left: 20px;
+  float: right;
+}
+
+.centered {
+  margin: auto;
+  display: block;
+  width: 80%;
+}
+
+.centered_img {
+  margin: auto;
+  display: block;
+  width: 50%;
+}
+
+.caption {
+  margin: auto;
+  display: block;
+  left: 50%;
+  text-align: center;
+}
+
+.librecounter_main {
+  margin: auto;
+}
+
+.librecounter {
+  height: 2.5em;
+  width: auto;
+  display: inline;
+  vertical-align: middle;
+}
