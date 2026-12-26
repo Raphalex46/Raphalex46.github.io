@@ -1,7 +1,7 @@
 +++
 title = "\"AI\", tools, and the upcoming collective offloading of understanding"
 author = "Raphaël Colin"
-date = 2026-12-24
+date = 2026-12-26
 +++
 
 As literally 100% of people working in research or tech right now, I've been
@@ -63,8 +63,7 @@ the understanding of their work. It is probably possible to use it like
 a tool, but it's also possible to let it rip and make a bunch of decisions.
 With the line being so blurry, you might actually slip from one side of the
 line to the other side without even realizing it. Factor into it other
-effects such as
-[automation blindness](https://pluralistic.net/2023/08/23/automation-blindness/#humans-in-the-loop),
+effects such as _automation blindness_[^2]
 and you wouldn't really be able to tell when you start to just accept what
 the LLM outputs without thinking critically.
 
@@ -152,8 +151,14 @@ in this place while knowing this. **Spoilers**: it doesn't end well.
 term. Before "AI", we mainly talked about machine learning, which is part of
 the broader field that is AI research. I think we should not let the big "AI"
 labs reduce the term "AI" to their LLMs.
-[^2]: This is how Cory Doctorow puts it in his great book,
+[^2]: [Automation blindness](https://pluralistic.net/2023/08/23/automation-blindness/#humans-in-the-loop)
+happens when people whose job it is to check the output of machines (that are accurate most of the time)
+lose the ability to effectively detect when the output is wrong. This is not
+merely being bad at work but is an unavoidable consequence of how our brains function.
+
+[^3]: This is how Cory Doctorow puts it in his great book,
 [The Reverse Centaur's Guide to Life After
 AI](https://us.macmillan.com/books/9780374621575/thereversecentaursguidetolifeafterai/).
 I mostly resonate with this vision in my own attempts at making art, which is why
 I'm using it here.
+
