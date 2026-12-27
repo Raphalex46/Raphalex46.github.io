@@ -1,7 +1,7 @@
 +++
 title = "\"AI\", tools, and the upcoming collective offloading of understanding"
 author = "Raphaël Colin"
-date = 2026-12-26
+date = 2026-12-27
 +++
 
 As literally 100% of people working in research or tech right now, I've been
