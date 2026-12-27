@@ -19,6 +19,10 @@ execution context.
 
 I like computers, music (especially of the metal variety), singing karaoke and many other things!
 
+### Projects
+
+I am currently developing a language for musical notation called **Tombstone**. You can check the project out on [Codeberg](https://codeberg.org/Raphalex/tombstone/).
+
 ### Music
 
 I'm the guitar player in a small french thrash metal band called **Kernel
