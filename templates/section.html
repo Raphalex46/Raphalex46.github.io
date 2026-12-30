@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="content-section">
+    {% if section.title %}<h1>{{ section.title }}</h1>{% endif %}
+    {{ section.content | safe }}
+
+    {% set pages = section.pages %}
+    {% if paginator %}{% set pages = paginator.pages %}{% endif %}
+    {% if pages %}
+    <ul class="content-list">
+      {% if section.extra.transparent_pages %}
+        {% for page in pages %}
+        {% include "transparent_pages.html" %}
+        {% endfor %}
+      {% else %}
+        {% for page in pages %}
+            {% include "partials/content-listing-item.html" %}
+        {% endfor %}
+      {%endif%}
+    </ul>
+    {% endif %}
+
+    {% if paginator and paginator.number_pagers > 1 %}
+        {% include "partials/pagination.html" %}
+    {% endif %}
+</section>
+{% endblock content %}

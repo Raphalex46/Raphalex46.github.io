@@ -27,7 +27,8 @@ build_search_index = false
 title = "Raphaël Colin"
 translations = {
 home = "|accueil|",
-blog = "|blog|"
+blog = "|blog|",
+breadcrumbs = "|miettes de pain|"
 }
 
 [translations]
@@ -45,6 +46,7 @@ author = "Raphaël Colin"
 header_nav = [
   { path = "@/_index.md", key = "home", name = "|home|" },
   { path = "@/blog/_index.md", key = "blog", name = "|blog|" },
+  { path = "@/breadcrumbs/_index.md", key = "breadcrumbs", name = "|breadcrumbs|" },
 ]
 
 [slugify]

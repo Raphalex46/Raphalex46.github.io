@@ -1,0 +1,11 @@
+<li class="title-list-no-marker">
+    <h4> {{ page.title }} </h4>
+
+    {% if page.date %}
+    <time class="content-meta" datetime="{{ page.date }}">{{ page.date | date(format="%Y-%m-%d") }}</time>
+    {% endif %}
+    <div>
+      {{ page.content | safe }}
+    </div>
+    <hr/>
+</li>
