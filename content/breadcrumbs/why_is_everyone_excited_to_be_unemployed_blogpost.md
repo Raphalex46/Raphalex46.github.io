@@ -33,7 +33,7 @@ least as much time as writing it yourself, really makes me question myself whene
 >
 >We need only look at history to see how anything short of option 2 ends. When humanity automates away tasks once performed by the underclass, the displaced people must either adapt or die. AI threatens to displace every professional whose output can be replicated digitally. Whether you believe that it will succeed in doing so is immaterial to how the workers of the world should respond to what is being threatened. Once software developers have successfully automated each other out of their own jobs, there will be nothing left for them to do but go for everyone else's. It is absolutely essential that all industries stand together. Generative AI usage is unethical across the board. It poses the same threats to the world whether it is used to generate written language, images, code, or anything else.
 
-As is often the case, it is important that is is not _simply_ a question of
+As is often the case, it is important to understand that this is not _simply_ a question of
 "technological progress", but it is an inherently political issue, and anyone
 trying to insist that rejecting "AI" is reactionary is obfuscating that fact.
 
