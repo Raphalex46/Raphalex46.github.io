@@ -63,3 +63,37 @@ ol li:hover::marker {
   color: var(--accent);
   font-weight: normal;
 }
+
+@keyframes multi-color-anim {
+  0% {
+    color: magenta;
+  }
+
+  16.6% {
+    color: cyan;
+  }
+
+  33.2% {
+    color: lime;
+  }
+
+  50% {
+    color: yellow;
+  }
+
+  66.4% {
+    color: orange;
+  }
+
+  83% {
+    color: red;
+  }
+
+  100% {
+    color: magenta;
+  }
+}
+
+.multi-color {
+  animation: multi-color-anim 7s linear infinite running;
+}

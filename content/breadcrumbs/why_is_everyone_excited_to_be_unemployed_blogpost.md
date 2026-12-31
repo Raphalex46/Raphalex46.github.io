@@ -14,7 +14,7 @@ Here are a few excerpt that stood out to me, though I encourage you to read the 
 
 **About the classic "coding was never the interesting part and you have to up your game and think about architecture and software at a higher level" argument:**
 
-> The reductive meme that "writing code was never the bottleneck" fails to reckon with the reality that the supposed actual bottlenecks — architecting, benchmarking, reviewing code, disseminating knowledge between teammates — can also be sped up dramatically or made entirely obsolete by LLM agents. Just because it would take you a half-hour to decide if you want to use a queue or a message broker doesn't invalidate an LLM generating the same conclusion in a fraction of the time. At the scale that 99% of businesses operate at, it doesn't matter which option is selected. They just need someone (or something) to pick one and get to work. The faster the better
+> The reductive meme that "writing code was never the bottleneck" fails to reckon with the reality that the supposed actual bottlenecks — architecting, benchmarking, reviewing code, disseminating knowledge between teammates — can also be sped up dramatically or made entirely obsolete by LLM agents. Just because it would take you a half-hour to decide if you want to use a queue or a message broker doesn't invalidate an LLM generating the same conclusion in a fraction of the time. At the scale that 99% of businesses operate at, it doesn't matter which option is selected. They just need someone (or something) to pick one and get to work. The faster the better.
 
 **About "using just a little bit, and staying in control":**
 > LLM usage has consequences though; it is viral, in the sense that using an LLM to make changes to a codebase necessitates further LLM usage as the codebase grows untenably.
@@ -26,7 +26,7 @@ least as much time as writing it yourself, really makes me question myself whene
 **No comment:**
 > Meanwhile, devs are revealing themselves to be just as short-sighted as the corporate suits they love to complain about working for.
 
-**And finally: AI does not need to become sentient to pose a thread to us all, it is already doing the job:**
+**And finally, "AI" does not need to become sentient to pose a threat to us all, it is already doing the job:**
 > For developers, there are two ways forward:
 > 1. Continue embracing and participating in the erosion of our own livelihoods and the livelihoods of millions of others.
 > 2. Join up with the rest of the working class and reject corporations' attempts to seize control, not only of software production, but of society at large.
@@ -36,3 +36,5 @@ least as much time as writing it yourself, really makes me question myself whene
 As is often the case, it is important that is is not _simply_ a question of
 "technological progress", but it is an inherently political issue, and anyone
 trying to insist that rejecting "AI" is reactionary is obfuscating that fact.
+
+<p class="multi-color">I hope the few who read this will spend a nice new year's eve!</p>
