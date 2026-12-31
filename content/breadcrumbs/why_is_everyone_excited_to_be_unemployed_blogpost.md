@@ -12,11 +12,11 @@ this "AI era".
 
 Here are a few excerpt that stood out to me, though I encourage you to read the whole thing:
 
-**About the classic "coding was never the interesting part argument, you have to up your game and think about architecture and software at a higher level:**
+**About the classic "coding was never the interesting part and you have to up your game and think about architecture and software at a higher level" argument:**
 
 > The reductive meme that "writing code was never the bottleneck" fails to reckon with the reality that the supposed actual bottlenecks — architecting, benchmarking, reviewing code, disseminating knowledge between teammates — can also be sped up dramatically or made entirely obsolete by LLM agents. Just because it would take you a half-hour to decide if you want to use a queue or a message broker doesn't invalidate an LLM generating the same conclusion in a fraction of the time. At the scale that 99% of businesses operate at, it doesn't matter which option is selected. They just need someone (or something) to pick one and get to work. The faster the better
 
-**About "using just a little bit, and staying in control:**
+**About "using just a little bit, and staying in control":**
 > LLM usage has consequences though; it is viral, in the sense that using an LLM to make changes to a codebase necessitates further LLM usage as the codebase grows untenably.
 
 This coupled with the fact that _really_ understanding the code an LLM outputs requires at
