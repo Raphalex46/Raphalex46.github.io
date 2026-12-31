@@ -22,7 +22,7 @@
     {%- for page in pages %}
     <entry xml:lang="{{ page.lang }}">
       {% if "breadcrumbs" in page.components %}
-      {% set prefix = "Breadcrumbs: " %}
+      {% set prefix = "Breadcrumb: " %}
       {% else %}
       {% set prefix = "" %}
       {% endif %}
