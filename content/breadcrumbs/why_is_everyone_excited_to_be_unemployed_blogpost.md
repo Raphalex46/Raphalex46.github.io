@@ -1,6 +1,6 @@
 +++
 title = "Why is everyone excited to be unemployed?"
-date = 2026-12-30
+date = 2026-12-31
 +++
 
 Here's an interesting article I stumbled upon on [Lobsters](https://lobste.rs):
