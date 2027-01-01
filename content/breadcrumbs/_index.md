@@ -5,6 +5,7 @@ sort_by = "date"
 transparent_pages = true
 +++
 
-This section is for breadcrumbs: little thoughts and stuff I want to share or express without writing full-blown blog posts.
+This section is for breadcrumbs: little thoughts I want to express or stuff I found interesting
+and wanted to share without writing full-blown blog posts.
 
 <hr/>
