@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+
+
+
+    
+
+
+
+
+
+
+
+    
+
+
+
+
+
+
+<html lang="en" dir="ltr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="color-scheme" content="light dark">
+        <title>Breadcrumbs | Raphaël Colin</title>
+
+        
+        <meta name="author" content="Raphaël Colin">
+        <link rel="canonical" href="https://raphalex46.github.io/breadcrumbs/">
+
+        
+        
+        
+        <link rel="alternate" hreflang="en" href="https://raphalex46.github.io/breadcrumbs/">
+        <link rel="alternate" hreflang="x-default" href="https://raphalex46.github.io/breadcrumbs/">
+        
+
+        <meta property="og:title" content="Breadcrumbs">
+        
+        <meta property="og:site_name" content="Raphaël Colin">
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://raphalex46.github.io/breadcrumbs/">
+        
+        
+
+        
+        
+        
+        <link rel="alternate" type="application/atom+xml" title="Raphaël Colin" href="https://raphalex46.github.io/atom.xml">
+        
+        
+
+        <script>
+            (function () {
+                try {
+                    var theme = localStorage.getItem("theme");
+                    if (theme !== "light" && theme !== "dark") {
+                        theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+                    }
+                    document.documentElement.dataset.theme = theme;
+                } catch (error) {
+                    /* Storage may be unavailable; the CSS fallback still applies. */
+                }
+            })();
+        </script>
+        <noscript><style>#theme-toggle { display: none; }</style></noscript>
+
+        <link rel="stylesheet" href="https://raphalex46.github.io/css/sucss.css">
+        <link rel="stylesheet" href="https://raphalex46.github.io/css/style.css">
+        <link rel="stylesheet" href="https://raphalex46.github.io/css/custom.css">
+
+        
+        
+        <link rel="icon" href="https://raphalex46.github.io/favicon.ico">
+        
+    </head>
+    <body>
+        <a class="skip-link" href="#main">Skip to content</a>
+        
+
+
+
+
+    
+
+<header class="site-header">
+    <nav id="nav-bar" aria-label="Main navigation">
+        
+        <ul class="nav-list">
+            
+                
+                
+                
+                
+                    
+                    
+                        
+                        
+                    
+                    
+                
+
+                
+                    
+                    
+                        
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    <li>
+                        <a href="https://raphalex46.github.io/" hreflang="en">|home|</a>
+                    </li>
+                
+            
+                
+                
+                
+                
+                    
+                    
+                        
+                        
+                    
+                    
+                
+
+                
+                    
+                    
+                        
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    <li>
+                        <a href="https://raphalex46.github.io/blog/" hreflang="en">|blog|</a>
+                    </li>
+                
+            
+                
+                
+                
+                
+                    
+                    
+                        
+                        
+                    
+                    
+                
+
+                
+                    
+                    
+                        
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    <li>
+                        <a href="https://raphalex46.github.io/breadcrumbs/" hreflang="en" class="active" aria-current="page">|breadcrumbs|</a>
+                    </li>
+                
+            
+        </ul>
+        
+
+        <div class="nav-actions">
+            
+
+    
+
+
+    
+
+
+    
+    
+
+
+
+
+
+
+
+
+
+
+
+<details class="language-switcher">
+    <summary title="Language">
+        <span class="visually-hidden">Language:</span>
+        <span lang="en" dir="ltr">en</span>
+        <svg class="icon icon-chevron" aria-hidden="true"><use href="https://raphalex46.github.io/icons.svg#chevronDown"></use></svg>
+    </summary>
+    <ul>
+        
+            
+            
+                
+                
+                <li>
+                    <a href="https://raphalex46.github.io/breadcrumbs/"
+                       lang="en"
+                       dir="ltr"
+                       hreflang="en"
+                       class="active" aria-current="true">en</a>
+                </li>
+            
+        
+            
+            
+                
+                
+                    
+                    
+                    <li>
+                        <a href="https://raphalex46.github.io/fr/"
+                           lang="fr"
+                           dir="ltr"
+                           title="fr — Homepage"
+                           aria-label="fr — Homepage">fr</a>
+                    </li>
+                
+            
+        
+    </ul>
+</details>
+
+
+            <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle color theme">
+                <svg class="icon icon-dark" aria-hidden="true"><use href="https://raphalex46.github.io/icons.svg#darkMode"></use></svg>
+                <svg class="icon icon-light" aria-hidden="true"><use href="https://raphalex46.github.io/icons.svg#lightMode"></use></svg>
+            </button>
+        </div>
+    </nav>
+</header>
+
+
+        <main id="main">
+            
+<section class="content-section">
+    <h1>Breadcrumbs</h1>
+    <p>This section is for breadcrumbs: little thoughts I want to express or stuff I found interesting
+and wanted to share without writing full-blown blog posts.</p>
+<hr/>
+
+
+    
+    
+    
+    <ul class="content-list">
+      
+        
+        <li class="title-list-no-marker">
+    <h4> How software development lost its way </h4>
+
+    
+    <time class="content-meta" datetime="2027-01-01">2027-01-01</time>
+    
+    <div>
+      <p>Related to my <a href="/blog/ai">blog post on "AI"</a>, I stumbled upon this piece as well:
+<a rel="external" href="https://berthub.eu/articles/posts/how-software-development-lost-its-way-but-we-should-continue-with-serious-software/">"How software development lost its way, and how we can continue to make serious software"</a>.</p>
+<p>I found that it touched upon similar points to those I bring up about the offloading
+of collective understanding.</p>
+<p>The only thing I would argue though, is
+the fact that for some people (myself included), the actual performance of
+"AI" on whether it can create reliable and useful software in the long term
+and build an understanding, is irrelevant when it comes to our own desire to
+pursue software without it. As long as you want to keep your own joy of programming
+alive, you don't have to bow down to it, the risk is not being able to keep entertaining
+that joy for a living, but that was always an anomaly under capitalism.</p>
+<p>Assuming "AI" stays and I still want to pursue making a living off of programming,
+the only hopeful path I see is that after all of this comes crashing down, we will eventually
+develop and use "AI" tools (maybe they will be called differently), that somehow:</p>
+<ol>
+<li>are not anthropomorphic in any way;</li>
+<li>are consistent;</li>
+<li>have a well defined scope for their application;</li>
+<li>don't take the joy of programming away.</li>
+</ol>
+<p>On that last point, people will tell me that the current tools don't take <strong>their</strong>
+joy away, and that therefore they don't take <strong>my</strong> joy away. Go figure that out.</p>
+<p class="multi-color">Happy new year everyone!</p>
+
+    </div>
+    <hr/>
+</li>
+
+        
+        <li class="title-list-no-marker">
+    <h4> Why is everyone excited to be unemployed? </h4>
+
+    
+    <time class="content-meta" datetime="2026-12-31">2026-12-31</time>
+    
+    <div>
+      <p>Here's an interesting article I stumbled upon on <a rel="external" href="https://lobste.rs">Lobsters</a>:
+<a rel="external" href="https://foal.neocities.org/post/llm_programming">Why is everyone excited to be unemployed?</a>.</p>
+<p>The post is pretty long, but I found it quite interesting as it puts into words
+the apparent paradox of how professional software engineers seem to be handling
+this "AI era".</p>
+<p>Here are a few excerpt that stood out to me, though I encourage you to read the whole thing:</p>
+<p><strong>About the classic "coding was never the interesting part and you have to up your game and think about architecture and software at a higher level" argument:</strong></p>
+<blockquote>
+<p>The reductive meme that "writing code was never the bottleneck" fails to reckon with the reality that the supposed actual bottlenecks — architecting, benchmarking, reviewing code, disseminating knowledge between teammates — can also be sped up dramatically or made entirely obsolete by LLM agents. Just because it would take you a half-hour to decide if you want to use a queue or a message broker doesn't invalidate an LLM generating the same conclusion in a fraction of the time. At the scale that 99% of businesses operate at, it doesn't matter which option is selected. They just need someone (or something) to pick one and get to work. The faster the better.</p>
+</blockquote>
+<p><strong>About "using just a little bit, and staying in control":</strong></p>
+<blockquote>
+<p>LLM usage has consequences though; it is viral, in the sense that using an LLM to make changes to a codebase necessitates further LLM usage as the codebase grows untenably.</p>
+</blockquote>
+<p>This coupled with the fact that <em>really</em> understanding the code an LLM outputs requires at
+least as much time as writing it yourself, really makes me question myself whenever I think that
+"maybe an LLM would be useful in this particular use case".</p>
+<p><strong>No comment:</strong></p>
+<blockquote>
+<p>Meanwhile, devs are revealing themselves to be just as short-sighted as the corporate suits they love to complain about working for.</p>
+</blockquote>
+<p><strong>And finally, "AI" does not need to become sentient to pose a threat to us all, it is already doing the job:</strong></p>
+<blockquote>
+<p>For developers, there are two ways forward:</p>
+<ol>
+<li>Continue embracing and participating in the erosion of our own livelihoods and the livelihoods of millions of others.</li>
+<li>Join up with the rest of the working class and reject corporations' attempts to seize control, not only of software production, but of society at large.</li>
+</ol>
+<p>We need only look at history to see how anything short of option 2 ends. When humanity automates away tasks once performed by the underclass, the displaced people must either adapt or die. AI threatens to displace every professional whose output can be replicated digitally. Whether you believe that it will succeed in doing so is immaterial to how the workers of the world should respond to what is being threatened. Once software developers have successfully automated each other out of their own jobs, there will be nothing left for them to do but go for everyone else's. It is absolutely essential that all industries stand together. Generative AI usage is unethical across the board. It poses the same threats to the world whether it is used to generate written language, images, code, or anything else.</p>
+</blockquote>
+<p>As is often the case, it is important to understand that this is not <em>simply</em> a question of
+"technological progress", but it is an inherently political issue, and anyone
+trying to insist that rejecting "AI" is reactionary is obfuscating that fact.</p>
+<p class="multi-color">I hope the few who read this will spend a nice new year's eve!</p>
+
+    </div>
+    <hr/>
+</li>
+
+        
+      
+    </ul>
+    
+
+    
+</section>
+
+        </main>
+
+        <footer>
+            <hr>
+<div id="footer-container">
+    
+
+    <p class="footer-credit">
+        <a target="_blank" rel="noopener noreferrer" href="https://github.com/Speyll/anemone">anemone</a>
+        · <a target="_blank" rel="noopener noreferrer" href="https://github.com/Speyll/suCSS">suCSS</a>
+        · <a target="_blank" rel="noopener noreferrer" href="https://www.getzola.org">Zola</a>
+        · traffic stats are obtained using <a href="https://github.com/alexfernandez/librecounter">LibreCounter</a>
+        <br/> <a href="https://librecounter.org/referer/show">
+<img class="librecounter" src="https://librecounter.org/counter.svg" referrerpolicy="unsafe-url" alt="Logo for librecounter"/>
+        </a>
+    </p>
+
+    
+    
+    <a class="no-style rss-link" href="https://raphalex46.github.io/atom.xml" aria-label="RSS feed">
+        <svg class="icon" aria-hidden="true"><use href="https://raphalex46.github.io/icons.svg#rss"></use></svg>
+    </a>
+    
+</div>
+
+
+        </footer>
+
+        <script src="https://raphalex46.github.io/js/script.js" defer></script>
+    </body>
+</html>

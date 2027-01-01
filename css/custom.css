@@ -1,0 +1,99 @@
+.floating_img_right {
+  margin-left: 20px;
+  float: right;
+}
+
+.centered {
+  margin: auto;
+  display: block;
+  width: 80%;
+}
+
+.centered_img {
+  margin: auto;
+  display: block;
+  width: 50%;
+}
+
+.caption {
+  margin: auto;
+  display: block;
+  left: 50%;
+  text-align: center;
+}
+
+.librecounter_main {
+  margin: auto;
+}
+
+.librecounter {
+  height: 2.5em;
+  width: auto;
+  display: inline;
+  vertical-align: middle;
+}
+
+.title-list-no-marker::marker {
+  content: "";
+}
+
+.title-list-no-marker:hover::marker {
+  content: "";
+}
+
+blockquote {
+  padding: 0 0 0 0.5rem;
+}
+
+ol {
+  list-style: none;
+  counter-reset: ol-counter;
+}
+
+li {
+  counter-increment: ol-counter;
+}
+
+ol li::marker {
+  content: counter(ol-counter)". ";
+}
+
+ol li:hover::marker {
+  content: counter(ol-counter)". ";
+  color: var(--accent);
+  font-weight: normal;
+}
+
+@keyframes multi-color-anim {
+  0% {
+    color: magenta;
+  }
+
+  16.6% {
+    color: cyan;
+  }
+
+  33.2% {
+    color: lime;
+  }
+
+  50% {
+    color: yellow;
+  }
+
+  66.4% {
+    color: orange;
+  }
+
+  83% {
+    color: red;
+  }
+
+  100% {
+    color: magenta;
+  }
+}
+
+.multi-color {
+  animation: multi-color-anim 7s linear infinite running;
+}
